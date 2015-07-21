@@ -36,7 +36,7 @@ Graphs 2 and 4 contain strictly drug and gene nodes, and is more useful when loo
 <li> Run an instance of Graph 1 in your local Neo4j</li>
 <li>Download PC.Reactome.EXTENDED_BINARY_SIF.hgnc from the Pathway Commons Data website (http://www.pathwaycommons.org/pc2/downloads)</li>
 <li> Open pathway_commons_import.py </li>
-<li> In the main function, ensure that the variable <i>data</i> points to your copy of the Pathway Commons dataset</li>
+<li> In the main function, ensure that the variable "data" points to your copy of the Pathway Commons dataset</li>
 <li>Execute Script</li>
 </ol>
 
@@ -45,7 +45,7 @@ Graphs 2 and 4 contain strictly drug and gene nodes, and is more useful when loo
 <li> Run an instance of Graph 2 in your local Neo4j</li>
 <li>Download PC.Reactome.EXTENDED_BINARY_SIF.hgnc from the Pathway Commons Data website (http://www.pathwaycommons.org/pc2/downloads)</li>
 <li> Open pathway_commons_import.py </li>
-<li> In the main function, ensure that the variable <i>data</i> points to your copy of the Pathway Commons dataset</li>
+<li> In the main function, ensure that the variable "data" points to your copy of the Pathway Commons dataset</li>
 <li>Execute Script</li>
 </ol>
 
