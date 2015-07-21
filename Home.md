@@ -9,8 +9,9 @@ The code provided was used to create a Neo4j graph instance of Tgen's drug targe
 <li> (Graph 4) Pathway Commons Only Drug-Genes (appends to Graph 2)</li>
 </ul>
 
-Graphs 1 and 3 contain information including Gene Aberrations, and references to the original rulebase CSV
-Graphs 2 and 4 contain strictly drug and gene nodes, and is more useful when looking at gene-gene interactions
+Graphs 1 and 3 contain information including Gene Aberrations, and references to the original rulebase CSV.
+
+Graphs 2 and 4 contain strictly drug and gene nodes, and is more useful when looking at gene-gene interactions.
 
 <h2>Creating Graph 1 (DTR_Complete)</h2>
 <ol>
