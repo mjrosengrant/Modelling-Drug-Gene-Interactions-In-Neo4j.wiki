@@ -5,8 +5,8 @@ The code provided was used to create a Neo4j graph instance of Tgen's drug targe
 <ul>
 <li> (Graph 1) Drug Target Rulebase Complete </li>
 <li> (Graph 2) Drug Target Rulebase Only Drug-Gene Interactions </li>
-<li> (Graph 3)Pathway Commons Complete (appends to Graph 1)</li>
-<li> (Graph 4)Pathway Commons Only Drug-Genes (appends to Graph 2)</li>
+<li> (Graph 3) Pathway Commons Complete (appends to Graph 1)</li>
+<li> (Graph 4) Pathway Commons Only Drug-Genes (appends to Graph 2)</li>
 </ul>
 
 Graphs 1 and 3 contain information including Gene Aberrations, and references to the original rulebase CSV
