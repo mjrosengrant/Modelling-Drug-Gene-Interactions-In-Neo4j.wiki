@@ -3,8 +3,8 @@
 <h2>Introduction</h2>
 The code provided was used to create a Neo4j graph instance of Tgen's drug target rulebase combined with the Pathway Commons gene interaction dataset. There are 4 versions of the graph which can be used for research purposes.
 <ul>
-<li> (Graph 1) Drug Target Rulebase Complete </li>
-<li> (Graph 2) Drug Target Rulebase Only Drug-Gene Interactions </li>
+<li> (Graph 1) Drug Target Rulebase (Complete) </li>
+<li> (Graph 2) Drug Target Rulebase Only (Drug-Gene Interactions) </li>
 <li> (Graph 3) Pathway Commons Complete (appends to Graph 1)</li>
 <li> (Graph 4) Pathway Commons Only Drug-Genes (appends to Graph 2)</li>
 </ul>
